@@ -47,12 +47,12 @@ Hello! I'm Mir, a passionate learner interested in mobile application developmen
 
 - [x] Started learning Dart
 - [x] Started learning Flutter
-- [ ] Learn Dart OOP
-- [ ] Master Flutter Widgets
-- [ ] Learn Navigation & State Management
-- [ ] Work with REST APIs
-- [ ] Build Complete Flutter Applications
-- [ ] Learn Firebase Integration
+- [x] Learn Dart OOP
+- [x] Master Flutter Widgets
+- [x] Learn Navigation & State Management
+- [x] Work with REST APIs
+- [x] Build Complete Flutter Applications
+- [x] Learn Firebase Integration
 
 ---
 
